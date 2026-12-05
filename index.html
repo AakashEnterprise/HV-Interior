@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HV Interior | Interior Designers in Rajkot</title>
+<meta name="description" content="HV Interior designs living rooms, bedrooms, kitchens, offices and restaurants in Rajkot, with turnkey delivery from concept to handover.">
+<meta name="theme-color" content="#F3F7F5">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top">
+  <a class="logo" href="#top" aria-label="HV Interior home"><b>HV</b><span>Interior</span></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <nav class="menu" id="menu" aria-label="Primary"><a href="#rooms">Rooms</a><a href="#services">Services</a><a href="#palette">Materials</a><a href="#process">Process</a><a href="#visit">Visit</a><a class="btn" href="#enquire">Get a quote</a></nav>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Interior designers in Rajkot</p>
+      <h1>Rooms that feel like you, finished properly.</h1>
+      <p class="lead">From a single bedroom to a full turnkey home, one team plans, builds and styles every detail.</p>
+      <div class="cta"><a class="btn" data-wa="Hello HV Interior, I would like to discuss my project.">WhatsApp us</a><a class="btn ghost" id="callBtn">Call now</a></div>
+    </div>
+    <div class="hero-vis">
+      <figure class="hero-fig pebble" id="heroFig">
+        <img src="assets/img/hero.webp" width="680" height="906" alt="Living room with sage leather seating, a veneer ceiling band and a gallery wall" fetchpriority="high">
+        <div id="pins"></div>
+      </figure>
+      <div class="pin-note" id="pinNote" aria-live="polite"><b id="pnT"></b><span id="pnD"></span></div>
+      <p class="hint">Tap the dots to see what makes the room work.</p>
+    </div>
+  </div>
+</section>
+
+<section class="facts" aria-label="At a glance"><div class="wrap facts-row" id="facts"></div></section>
+
+<section class="sec" id="rooms">
+  <div class="wrap">
+    <div class="head"><h2>Room by room</h2><p>Browse our work. Tap any photo to see it full size.</p></div>
+    <div class="chips" id="chips" role="tablist" aria-label="Filter rooms"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="sec tint" id="services">
+  <div class="wrap">
+    <div class="head"><h2>What we do</h2><p id="svcCount"></p></div>
+    <div class="chips scroll" id="svcTabs" role="tablist" aria-label="Service groups"></div>
+    <div class="svc-panel" id="svcPanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="sec" id="palette">
+  <div class="wrap">
+    <div class="head"><h2>Our material palette</h2><p>Soft greens, warm oak and quiet greys. These are the finishes you will find across our rooms.</p></div>
+    <div class="swatches" id="swatches"></div>
+  </div>
+</section>
+
+<section class="sec tint" id="process">
+  <div class="wrap">
+    <div class="head"><h2>How it works</h2></div>
+    <ol class="steps">
+      <li><b>Brief and site visit</b><span>We visit, measure and listen to how you live and what you want to spend.</span></li>
+      <li><b>Plan and design</b><span>Layouts, lighting and joinery drawn clearly, with finishes chosen together.</span></li>
+      <li><b>Build and fit-out</b><span>Our turnkey team handles carpentry, electrical, painting and installation.</span></li>
+      <li><b>Style and handover</b><span>Curtains, decor and art are placed, and you walk in to a finished home.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="enquire">
+  <div class="wrap enq">
+    <div class="head"><h2>Start your project</h2><p>Share a few details. They open in WhatsApp as a ready message, and we reply to arrange a visit.</p></div>
+    <form id="f" novalidate>
+      <label>Your name<input name="Name" autocomplete="name" enterkeyhint="next"></label>
+      <label>Mobile number<input name="Mobile" type="tel" inputmode="tel" autocomplete="tel" enterkeyhint="next"></label>
+      <fieldset><legend>What do you need?</legend>
+        <div class="chips wrapchips" id="needs"></div></fieldset>
+      <label>Area or location<input name="Location" placeholder="e.g. 3 BHK, Mavdi" enterkeyhint="next"></label>
+      <label>Budget<select name="Budget"><option value="">Prefer to discuss</option><option>Under ₹5 lakh</option><option>₹5 to 15 lakh</option><option>₹15 to 40 lakh</option><option>Above ₹40 lakh</option></select></label>
+      <label>Anything else?<textarea name="Notes" rows="3"></textarea></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn block" type="submit">Send on WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section class="sec tint" id="visit">
+  <div class="wrap visit">
+    <div><h2>Visit the studio</h2>
+      <address><span data-cfg="address"></span><br><a id="call3" class="num"><span data-cfg="phoneShow"></span></a></address>
+      <div class="cta"><a class="btn" id="mapBtn" target="_blank" rel="noopener">Get directions</a><a class="btn ghost" id="call2">Call now</a></div></div>
+    <div class="faq">
+      <details><summary>Do you handle the whole project?</summary><p>Yes. Our turnkey service covers design, execution and styling under one team.</p></details>
+      <details><summary>Do you work on offices and restaurants?</summary><p>Yes. We design commercial interiors including offices and restaurants.</p></details>
+      <details><summary>Can you help with just one room?</summary><p>Of course. Many clients start with a single bedroom, kitchen or living room.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><a class="logo" href="#top"><b>HV</b><span>Interior</span></a><p>Interior designers, Rajkot</p><p>© <span id="yr"></span> HV Interior</p></div></footer>
+
+<nav class="dock" aria-label="Quick actions"><a id="dCall">Call</a><a id="dWa">WhatsApp</a><a href="#enquire">Quote</a></nav>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-x" id="lbX" aria-label="Close">&times;</button>
+  <figure><img id="lbImg" alt=""><figcaption><span id="lbCap"></span><span id="lbNo"></span></figcaption></figure>
+  <div class="lb-nav"><button id="lbP" aria-label="Previous">&larr;</button><button id="lbN" aria-label="Next">&rarr;</button></div>
+</div>
+<script src="js/data.js"></script><script src="js/main.js"></script>
+</body>
+</html>
